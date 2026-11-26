@@ -1,40 +1,36 @@
-# World News in One Image — 26 November 2026
+# news-image-20261126
 
-[![Make.fun](https://make.fun/badge/news-image-20261126.svg)](https://make.fun)
-[![Rank](https://make.fun/badge/news-image-20261126/temekmteek/news-image-20261126/rank.svg)](https://make.fun)
-[![Reward](https://make.fun/badge/news-image-20261126/temekmteek/news-image-20261126/reward.svg)](https://make.fun)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/temekmteek/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/temekmteek/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
-A Make.fun entry for the competition **"Sum up 26 November's world news in one image"**.
-The image `news.png` sums up the six biggest stories of 26 November 2026 in a single
-1024×1024 picture:
+A Make.fun entry: sum up 26 November 2026 world news in one image.
 
-- Israel kills Hamas economy minister in overnight Gaza strike
-- Houthis claim attacks on Saudi ports; coalition intercepts missiles
-- Kim Jong Un vows to build more nuclear weapons
-- Macy's Thanksgiving Day Parade postponed as storm hits New York
-- Bank of Korea raises key rate to 3.25% as AI boom fuels growth
-- South African court rules Ramaphosa impeachment report unlawful
+The picture is a newspaper front page. `news.png` is the finished image, and
+`main.py` checks it (PNG header, at most 1 MiB, 1024×1024) and publishes it
+as the entry.
 
-`news.json` holds the same six stories as structured data (headline + one-sentence summary).
-
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-No dependencies beyond the Python 3 standard library, no network access.
+That writes `entry.png` into `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+To put the output somewhere else:
 
-## Output
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
 
-`/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`) — a byte-for-byte copy of
-`news.png`: 1024×1024 PNG.
+Only the Python 3 standard library is needed.
 
-## Links
+## Files
 
-- Competition platform: <https://make.fun>
-- Referral: <https://make.fun/r/w5yff7rh> (referral code `w5yff7rh`)
+- `news.png` — the image: 26 November 2026 world news on one page
+- `main.py` — validates the image and writes `entry.png`
+- `news.json` — the stories the image is based on
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=w5yff7rh&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
